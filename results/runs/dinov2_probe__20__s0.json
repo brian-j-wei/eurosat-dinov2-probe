@@ -1,0 +1,19 @@
+{
+ "model": "dinov2_probe",
+ "budget": "20",
+ "seed": 0,
+ "n_train": 200,
+ "accuracy": 0.8627777777777778,
+ "macro_f1": 0.859962380521657,
+ "tune_s": 3.798127869002201,
+ "fit_s": 0.6471361987030967,
+ "infer_s": 15.748873340999126,
+ "params": {
+  "clf__alpha": 0.01,
+  "cv_macro_f1": 0.8733,
+  "tuned_on": 200,
+  "probe_fit_s": 0.07,
+  "extract_train_s": 0.58,
+  "extract_test_s": 15.72
+ }
+}

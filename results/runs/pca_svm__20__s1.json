@@ -1,0 +1,18 @@
+{
+ "model": "pca_svm",
+ "budget": "20",
+ "seed": 1,
+ "n_train": 200,
+ "accuracy": 0.42814814814814817,
+ "macro_f1": 0.40125348317606824,
+ "tune_s": 16.485935789001815,
+ "fit_s": 0.1414737029990647,
+ "infer_s": 0.3472176949981076,
+ "params": {
+  "clf__C": 100,
+  "clf__gamma": 0.3,
+  "pca__n_components": 10,
+  "cv_macro_f1": 0.4151,
+  "tuned_on": 200
+ }
+}

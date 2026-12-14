@@ -1,0 +1,17 @@
+{
+ "model": "pca_logreg",
+ "budget": "100",
+ "seed": 1,
+ "n_train": 1000,
+ "accuracy": 0.40555555555555556,
+ "macro_f1": 0.3884837052924191,
+ "tune_s": 24.017366908999975,
+ "fit_s": 0.31613469200237887,
+ "infer_s": 0.23709244500059867,
+ "params": {
+  "clf__alpha": 1,
+  "pca__n_components": 10,
+  "cv_macro_f1": 0.3893,
+  "tuned_on": 1000
+ }
+}
